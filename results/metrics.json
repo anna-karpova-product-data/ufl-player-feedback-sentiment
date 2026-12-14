@@ -1,0 +1,120 @@
+{
+  "train_n": 27,
+  "ordinary_test_n": 11,
+  "mixed_n": 1,
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "baseline_macro_f1": 0.1429,
+  "model_macro_f1": 0.8333,
+  "confusion_matrix": [
+    [
+      3,
+      0,
+      2
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      3
+    ]
+  ],
+  "examples": [
+    {
+      "text": "the controls are excellent",
+      "true": "positive",
+      "predicted": "positive",
+      "topics": [
+        "controls"
+      ]
+    },
+    {
+      "text": "matchmaking is good",
+      "true": "positive",
+      "predicted": "positive",
+      "topics": [
+        "matchmaking"
+      ]
+    },
+    {
+      "text": "the store feels fair",
+      "true": "positive",
+      "predicted": "positive",
+      "topics": [
+        "monetization"
+      ]
+    },
+    {
+      "text": "controls are frustrating",
+      "true": "negative",
+      "predicted": "negative",
+      "topics": [
+        "controls"
+      ]
+    },
+    {
+      "text": "matchmaking is awful",
+      "true": "negative",
+      "predicted": "negative",
+      "topics": [
+        "matchmaking"
+      ]
+    },
+    {
+      "text": "the prices are terrible",
+      "true": "negative",
+      "predicted": "negative",
+      "topics": [
+        "monetization"
+      ]
+    },
+    {
+      "text": "the store has several prices",
+      "true": "neutral",
+      "predicted": "neutral",
+      "topics": [
+        "monetization"
+      ]
+    },
+    {
+      "text": "matchmaking uses ranked rules",
+      "true": "neutral",
+      "predicted": "neutral",
+      "topics": [
+        "matchmaking"
+      ]
+    },
+    {
+      "text": "performance varies by match",
+      "true": "neutral",
+      "predicted": "neutral",
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "text": "great another laggy match",
+      "true": "negative",
+      "predicted": "positive",
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "text": "not good controls",
+      "true": "negative",
+      "predicted": "positive",
+      "topics": [
+        "controls"
+      ]
+    }
+  ],
+  "mixed_prediction": "negative"
+}
