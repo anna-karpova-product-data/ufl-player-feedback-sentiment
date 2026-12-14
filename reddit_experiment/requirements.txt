@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+vaderSentiment==3.3.2
+langdetect==1.0.9

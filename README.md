@@ -1,6 +1,10 @@
-# Player feedback sentiment — synthetic football-game demonstration
+# Player feedback sentiment — football-game case studies
 
-**Question:** how could a product team organize football-game feedback by topic and sentiment? This is a **fictional prototype**, not an analysis of real UFL reviews. No UFL comments, employer data, player identifiers, release chronology, or claims about UFL are included. The repository name reflects the intended future case, not its present data source.
+This repository contains a synthetic prototype and an **experimental analysis of a partial UFL Reddit export**. The Reddit model performed poorly in a small manual review; its scores must not be interpreted as reliable sentiment trends. See [the Reddit case and its limitations](reddit_experiment/README.md).
+
+## Synthetic prototype
+
+**Question:** how could a product team organize football-game feedback by topic and sentiment? The following prototype uses fictional examples, not real UFL reviews.
 
 ## What the prototype does
 
